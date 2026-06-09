@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Loan Application">
+        <div class="form">
+            <lightning-input label="Applicant Name" value={applicantName} data-field="applicantName" onchange={handleChange} required></lightning-input>
+            <lightning-input type="email" label="Email" value={applicantEmail} data-field="applicantEmail" onchange={handleChange} required></lightning-input>
+            <lightning-combobox label="Employment Status" value={employmentStatus} data-field="employmentStatus" options={employmentOptions} onchange={handleChange} required></lightning-combobox>
+            <lightning-input type="number" label="Annual Income" value={annualIncome} data-field="annualIncome" onchange={handleChange} formatter="currency" required></lightning-input>
+            <lightning-input type="number" label="Requested Amount" value={requestedAmount} data-field="requestedAmount" onchange={handleChange} formatter="currency" required></lightning-input>
+            <lightning-input type="number" label="Loan Term Months" value={loanTermMonths} data-field="loanTermMonths" onchange={handleChange} min="6" max="360" required></lightning-input>
+            <lightning-input type="number" label="Debt To Income Ratio" value={debtToIncomeRatio} data-field="debtToIncomeRatio" onchange={handleChange} min="0" max="100"></lightning-input>
+
+            <div class="actions">
+                <lightning-button label="Submit Application" variant="brand" onclick={submit} disabled={isSubmitting}></lightning-button>
+            </div>
+
+            <template if:true={result}>
+                <div class="result" role="status">
+                    <p>Application submitted.</p>
+                    <p>Status: {result.status}</p>
+                    <p>Eligibility: {result.eligibilityStatus}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

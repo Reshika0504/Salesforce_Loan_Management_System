@@ -1,0 +1,14 @@
+{
+  "name": "salesforce-loan-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "sf project deploy start --source-dir force-app",
+    "test": "sf apex run test --test-level RunLocalTests --result-format human --code-coverage",
+    "lint": "eslint force-app/main/default/lwc/**/*.js"
+  },
+  "devDependencies": {
+    "@salesforce/eslint-config-lwc": "^3.6.0",
+    "eslint": "^8.57.0"
+  }
+}

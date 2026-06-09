@@ -1,0 +1,20 @@
+.form {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.result {
+    border-left: 4px solid #2e844a;
+    background: #f3f8f3;
+    padding: 0.75rem 1rem;
+}
+
+.result p {
+    margin: 0.2rem 0;
+}
