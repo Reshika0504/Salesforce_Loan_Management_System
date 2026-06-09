@@ -125,8 +125,4 @@ Run tests with:
 sf apex run test --test-level RunLocalTests --target-org loan-dev --code-coverage
 ```
 
-## CV Highlights
 
-- Built a Salesforce DX loan management application covering customer application intake, eligibility validation, officer assignment, approval workflow design, credit score API integration, and secure data access.
-- Developed Apex services, triggers, test classes, and LWC UI components following Salesforce best practices.
-- Implemented security controls using private sharing, validation rules, and permission sets.
